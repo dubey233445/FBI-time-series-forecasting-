@@ -1,0 +1,749 @@
+[2m2025-09-09T06:55:28.629653Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T06:55:28.629653Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T06:55:28.629653Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T16:38:18.442813Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T16:38:18.442813Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T16:38:18.442813Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T16:42:43.005897Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T16:42:43.011655Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T16:42:43.011655Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T16:42:43.573739Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized OpenAIService[0m
+[2m2025-09-09T16:43:23.678877Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:23.755174Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] LLM Request (CustomerDependentActionSchema) failed[0m
+[2m2025-09-09T16:43:23.755174Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 1191. Please try again in 2.382s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:24.917019Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:24.917019Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] LLM Request (CustomerDependentActionSchema) failed[0m
+[2m2025-09-09T16:43:24.917019Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 1151. Please try again in 2.302s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:25.307671Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:25.309025Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:25.312035Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 972. Please try again in 1.944s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:25.445407Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:25.448128Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:25.449203Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 971. Please try again in 1.942s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:25.549976Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:25.552936Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:25.555415Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 994. Please try again in 1.988s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:25.588317Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:25.588317Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:25.597480Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 1006. Please try again in 2.012s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:25.760794Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:25.764189Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:25.765091Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 982. Please try again in 1.964s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:26.232887Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:26.235894Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:26.236843Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 964. Please try again in 1.928s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:30.548615Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:30.548615Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] LLM Request (CustomerDependentActionSchema) failed[0m
+[2m2025-09-09T16:43:30.548615Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29573, Requested 1191. Please try again in 1.528s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.302348Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.304315Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:31.304315Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29492, Requested 972. Please try again in 928ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.339366Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.348572Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:31.349587Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29393, Requested 971. Please try again in 728ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.514587Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.514587Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] LLM Request (CustomerDependentActionSchema) failed[0m
+[2m2025-09-09T16:43:31.514587Z[0m [[31m[1merror    [0m] [1m[<main>][CustomerDependentActionDetector][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)][OpenAISchematicGenerator][LLM Request (CustomerDependentActionSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29018, Requested 1151. Please try again in 338ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.555878Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.555878Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:31.555878Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29289, Requested 994. Please try again in 566ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.632034Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.633765Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:31.633765Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29302, Requested 1006. Please try again in 616ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:31.719533Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:31.721613Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:31.723991Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29279, Requested 982. Please try again in 522ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:35.924692Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:35.927688Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:35.928696Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 971. Please try again in 1.942s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:35.968183Z[0m [[33m[1mwarning  [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] AgentIntentionProposer attempt 0 failed: ['Traceback (most recent call last):\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 80, in propose_agent_intention\n    proposition = await self._generate_agent_intention(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 187, in _generate_agent_intention\n    response = await self._schematic_generator.generate(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 135, in wrapped_func\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 65, in apply\n    raise e\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 125, in wrapped_func\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 137, in generate\n    return await self._do_generate(prompt, hints)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 193, in _do_generate\n    response = await self._client.chat.completions.create(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\resources\\chat\\completions\\completions.py", line 2583, in create\n    return await self._post(\n           ^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1794, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1594, in request\n    raise self._make_status_error_from_response(err.response) from None\n', "openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 971. Please try again in 1.942s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}\n"][0m
+[2m2025-09-09T16:43:38.188848Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:38.200317Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:38.202078Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 982. Please try again in 1.964s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:38.203998Z[0m [[33m[1mwarning  [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] AgentIntentionProposer attempt 0 failed: ['Traceback (most recent call last):\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 80, in propose_agent_intention\n    proposition = await self._generate_agent_intention(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 187, in _generate_agent_intention\n    response = await self._schematic_generator.generate(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 135, in wrapped_func\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 65, in apply\n    raise e\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 125, in wrapped_func\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 137, in generate\n    return await self._do_generate(prompt, hints)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 193, in _do_generate\n    response = await self._client.chat.completions.create(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\resources\\chat\\completions\\completions.py", line 2583, in create\n    return await self._post(\n           ^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1794, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1594, in request\n    raise self._make_status_error_from_response(err.response) from None\n', "openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 982. Please try again in 1.964s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}\n"][0m
+[2m2025-09-09T16:43:38.538594Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:38.538594Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:38.554287Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 994. Please try again in 1.988s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:38.554287Z[0m [[33m[1mwarning  [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] AgentIntentionProposer attempt 0 failed: ['Traceback (most recent call last):\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 80, in propose_agent_intention\n    proposition = await self._generate_agent_intention(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\services\\indexing\\guideline_agent_intention_proposer.py", line 187, in _generate_agent_intention\n    response = await self._schematic_generator.generate(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 135, in wrapped_func\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 65, in apply\n    raise e\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 144, in wrapped_func\n    return await policy.apply(state, func, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 60, in apply\n    return await func(state, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\core\\nlp\\policies.py", line 125, in wrapped_func\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 137, in generate\n    return await self._do_generate(prompt, hints)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\parlant\\adapters\\nlp\\openai_service.py", line 193, in _do_generate\n    response = await self._client.chat.completions.create(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\resources\\chat\\completions\\completions.py", line 2583, in create\n    return await self._post(\n           ^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1794, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n', '  File "C:\\Users\\priyanshu\\Desktop\\Skill\\vnb\\Lib\\site-packages\\openai\\_base_client.py", line 1594, in request\n    raise self._make_status_error_from_response(err.response) from None\n', "openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 994. Please try again in 1.988s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}\n"][0m
+[2m2025-09-09T16:43:39.072758Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:43:39.073760Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] LLM Request (AgentIntentionProposerSchema) failed[0m
+[2m2025-09-09T16:43:39.074871Z[0m [[31m[1merror    [0m] [1m[<main>][AgentIntentionProposer][OpenAISchematicGenerator][LLM Request (AgentIntentionProposerSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29966, Requested 965. Please try again in 1.862s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:43:42.949461Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2025-09-09T16:43:42.949461Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2025-09-09T16:43:42.949461Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2025-09-09T16:43:42.949461Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2025-09-09T16:43:42.949461Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2025-09-09T16:44:16.122078Z[0m [[32m[1minfo     [0m] [1m[RjyDi8HLSXy::process] Processing context for session UZA0IqbTBO finished in 12.143 seconds[0m
+[2m2025-09-09T16:45:22.959418Z[0m [[32m[1minfo     [0m] [1m[R3hmbNrVq9Z::process] Processing context for session UZA0IqbTBO finished in 8.783 seconds[0m
+[2m2025-09-09T16:46:50.016450Z[0m [[32m[1minfo     [0m] [1m[RCFdiUI2G5x::process] Processing context for session UZA0IqbTBO finished in 9.963 seconds[0m
+[2m2025-09-09T16:47:24.079686Z[0m [[32m[1minfo     [0m] [1m[RqPgMoD3ynk::process][GuidelineMatcher][RelationalGuidelineResolver] Skipped: Guideline CJ4Wh8tlLt deactivated due to unmet dependencies[0m
+[2m2025-09-09T16:47:31.676483Z[0m [[32m[1minfo     [0m] [1m[RqPgMoD3ynk::process] Processing context for session UZA0IqbTBO finished in 16.122 seconds[0m
+[2m2025-09-09T16:48:33.426394Z[0m [[31m[1merror    [0m] [1m[RiW19sHjDFV::process][GuidelineMatcher][Processing response analysis batches][GenericResponseAnalysisBatch][1 guidelines in 1 batches (batch size=5)][Batch of 1 guidelines][OpenAISchematicGenerator][LLM Request (GenericResponseAnalysisSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T16:48:33.430082Z[0m [[31m[1merror    [0m] [1m[RiW19sHjDFV::process][GuidelineMatcher][Processing response analysis batches][GenericResponseAnalysisBatch][1 guidelines in 1 batches (batch size=5)][Batch of 1 guidelines][OpenAISchematicGenerator][LLM Request (GenericResponseAnalysisSchema)] LLM Request (GenericResponseAnalysisSchema) failed[0m
+[2m2025-09-09T16:48:33.431071Z[0m [[31m[1merror    [0m] [1m[RiW19sHjDFV::process][GuidelineMatcher][Processing response analysis batches][GenericResponseAnalysisBatch][1 guidelines in 1 batches (batch size=5)][Batch of 1 guidelines][OpenAISchematicGenerator][LLM Request (GenericResponseAnalysisSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 29009, Requested 5261. Please try again in 8.54s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T16:48:48.150803Z[0m [[32m[1minfo     [0m] [1m[RiW19sHjDFV::process] Processing context for session UZA0IqbTBO finished in 51.924 seconds[0m
+[2m2025-09-09T16:58:21.108341Z[0m [[32m[1minfo     [0m] [1m[RnPDwpuWtxD::process] Processing context for session UZA0IqbTBO finished in 36.29 seconds[0m
+[2m2025-09-09T16:59:09.809932Z[0m [[32m[1minfo     [0m] [1m[RPISbMQ4G4k::process] Processing context for session UZA0IqbTBO finished in 24.542 seconds[0m
+[2m2025-09-09T17:00:12.335823Z[0m [[31m[1merror    [0m] [1m[R0TDxssHQpD::process][ToolCaller][Evaluation(built-in:schedule_appointment)][OpenAISchematicGenerator][LLM Request (SingleToolBatchSchema)] OpenAI API rate limit exceeded. Possible reasons:
+1. Your account may have insufficient API credits.
+2. You may be using a free-tier account with limited request capacity.
+3. You might have exceeded the requests-per-minute limit for your account.
+
+Recommended actions:
+- Check your OpenAI account balance and billing status.
+- Review your API usage limits in OpenAI's dashboard.
+- For more details on rate limits and usage tiers, visit:
+  https://platform.openai.com/docs/guides/rate-limits/usage-tiers
+[0m
+[2m2025-09-09T17:00:12.340091Z[0m [[31m[1merror    [0m] [1m[R0TDxssHQpD::process][ToolCaller][Evaluation(built-in:schedule_appointment)][OpenAISchematicGenerator][LLM Request (SingleToolBatchSchema)] LLM Request (SingleToolBatchSchema) failed[0m
+[2m2025-09-09T17:00:12.341150Z[0m [[31m[1merror    [0m] [1m[R0TDxssHQpD::process][ToolCaller][Evaluation(built-in:schedule_appointment)][OpenAISchematicGenerator][LLM Request (SingleToolBatchSchema)] Traceback (most recent call last):
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 275, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\core\loggers.py", line 411, in operation
+    yield
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 137, in generate
+    return await self._do_generate(prompt, hints)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\parlant\adapters\nlp\openai_service.py", line 193, in _do_generate
+    response = await self._client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   File "C:\Users\priyanshu\Desktop\Skill\vnb\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+ openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-Lc7fQQxrQi6j1qe2fyxgFxAO on tokens per min (TPM): Limit 30000, Used 30000, Requested 6554. Please try again in 13.108s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+[0m
+[2m2025-09-09T17:00:57.797583Z[0m [[32m[1minfo     [0m] [1m[R0TDxssHQpD::process] Processing context for session UZA0IqbTBO finished in 79.867 seconds[0m
+[2m2025-09-09T17:01:28.925691Z[0m [[33m[1mwarning  [0m] [1m[RDYRDSFskgR] HTTP Request: GET /sessions/UZA0IqbTBO/events cancelled after 30.321 seconds[0m
+[2m2025-09-09T17:01:28.929819Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (2)[0m
+[2m2025-09-09T17:01:28.958687Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2025-09-09T17:06:57.836270Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:06:57.836270Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:06:57.836270Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T17:06:58.679388Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized OpenAIService[0m
+[2m2025-09-09T17:07:20.745973Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2025-09-09T17:07:20.746977Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2025-09-09T17:07:20.746977Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Waiting for task 'websocket-logger' to finish[0m
+[2m2025-09-09T17:08:19.949945Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:08:19.949945Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:08:19.953854Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T17:08:20.542711Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized OpenAIService[0m
+[2m2025-09-09T17:08:39.819754Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2025-09-09T17:08:39.819754Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2025-09-09T17:08:39.819754Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Waiting for task 'websocket-logger' to finish[0m
+[2m2025-09-09T17:12:01.694946Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:12:01.694946Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:12:01.694946Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T17:22:26.495156Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:22:26.495156Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:22:26.509960Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T17:25:10.789535Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:25:10.789535Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:25:10.791543Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2025-09-09T17:32:12.155190Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.0.2[0m
+[2m2025-09-09T17:32:12.170984Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\priyanshu\Desktop\Skill\parlant-data'[0m
+[2m2025-09-09T17:32:12.170984Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
